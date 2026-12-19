@@ -1,0 +1,18 @@
+{
+  "title": "Dummy Title",
+  "upload_type": "software",
+  "description": "<p>A detailed description of this archive for Zenodo. Basic HTML tags like <b>bold</b>, <i>italics</i>, and lists are supported here.</p>",
+  "creators": [
+    {
+      "name": "Heiland, Randy",
+      "affiliation": "Michigan State University College of Human Medicine",
+      "orcid": "000-0002-7440-2905"
+    }
+  ],
+  "keywords": [
+    "agent-based modeling",
+    "multicellular modeling"
+  ],
+  "notes": "See the README.md in the root directory of the .zip for instructions, license, etc.."
+}
+
